@@ -1,0 +1,6 @@
+{
+  "name": "FGS Mabuhay Temple",
+  "description": "菲律賓佛光山官方網站入口 (FGS Mabuhay Temple Philippines Portal) - 弘揚人間佛教，深耕文化與教育。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
